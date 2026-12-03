@@ -1,0 +1,84 @@
+# ============================================================
+# .gitignore — Proyecto CALCULOAREA (Actividad 3 — LPR 2026)
+# ============================================================
+
+# ------------------------------------------------------------
+# Visual Studio Code
+# ------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# ------------------------------------------------------------
+# Archivos compilados y binarios (C++)
+# ------------------------------------------------------------
+*.exe
+*.exe.stackdump
+*.out
+*.app
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.gch
+*.pch
+
+# Carpetas de compilación
+build/
+bin/
+obj/
+out/
+dist/
+release/
+debug/
+
+# ------------------------------------------------------------
+# Archivos temporales de compiladores y editores
+# ------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.vs/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.make
+*.d
+
+# ------------------------------------------------------------
+# Sistema operativo
+# ------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# ------------------------------------------------------------
+# Entornos y configuraciones locales
+# ------------------------------------------------------------
+.env
+.env.*
+*.local
+
+# ------------------------------------------------------------
+# Archivos comprimidos de entrega (no se versionan)
+# ------------------------------------------------------------
+*.zip
+*.rar
+*.7z
